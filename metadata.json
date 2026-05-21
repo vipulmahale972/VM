@@ -1,0 +1,6 @@
+{
+  "name": "Biomechanics Posture Tracker",
+  "description": "Track human posture, joint flexibility, and gait alignment using a live camera feed, photo/video analysis, voice commands with spoken corrections, and downloadable PDF reports.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
